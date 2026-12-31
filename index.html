@@ -9,7 +9,7 @@
 body:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 20%,#f2b63a 0 10%,#c13b1b 38%,#4b0907 75%),repeating-linear-gradient(45deg,rgba(255,210,73,.025) 0 8px,transparent 8px 16px);filter:saturate(.95)}
 .game{position:relative;width:min(100vw,1280px);height:100dvh;min-height:620px;margin:auto;display:grid;grid-template-rows:86px 1fr 154px;padding:12px 20px 18px}
 .top{display:flex;align-items:center;justify-content:space-between;z-index:2}.brand{display:flex;align-items:center;gap:10px}.brand-mark{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#fff4aa 0 8%,#f59a1a 9% 20%,#bd2517 21% 65%,#64110d 66%);border:3px solid #ffd65c;box-shadow:0 4px 0 #6f170f,0 0 20px #ff9e18}.brand h1{margin:0;font-family:Georgia,serif;font-size:27px;line-height:.9;text-transform:uppercase;color:#fff1a4;text-shadow:2px 3px 0 #7b160d}.brand h1 span{display:block;font-size:13px;letter-spacing:7px;color:#ffc43a;margin-top:7px}.balance{height:58px;min-width:190px;border:2px solid #d89b27;border-radius:12px;background:linear-gradient(#75150e,#43100c);box-shadow:0 5px 0 #260806,inset 0 1px #f6bd5a;display:flex;align-items:center;justify-content:center;gap:10px}.coin{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle,#fff6a5 0 12%,#ffc72d 13% 55%,#d98b10 56%);border:2px solid #ffe982;box-shadow:0 2px 0 #9b4d08}.balance small{display:block;color:#dcae65;font-size:10px;text-transform:uppercase;letter-spacing:1px}.balance strong{font-size:22px;color:white}
-.machine{align-self:center;justify-self:center;width:min(780px,calc(100% - 20px));height:calc(100dvh - 272px);max-height:520px;min-height:390px;position:relative;border:7px solid #7c1d11;border-radius:28px;background:linear-gradient(135deg,#b42b17,#72130e);box-shadow:0 12px 0 #350807,0 22px 40px #1a0403,inset 0 0 0 3px #ed9a26}.machine:before,.machine:after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#ffcf50;top:-12px;box-shadow:0 65px 0 #ffcf50,0 130px 0 #ffcf50,0 195px 0 #ffcf50,0 260px 0 #ffcf50,0 325px 0 #ffcf50,0 390px 0 #ffcf50}.machine:before{left:-12px}.machine:after{right:-12px}
+.machine{align-self:center;justify-self:center;width:min(780px,calc(100% - 20px));height:calc(100dvh - 272px);max-height:520px;min-height:390px;position:relative;border:7px solid #7c1d11;border-radius:28px;background:linear-gradient(135deg,#b42b17,#72130e);box-shadow:0 12px 0 #350807,0 22px 40px #1a0403,inset 0 0 0 3px #ed9a26}.machine:before,.machine:after{content:"";position:absolute;z-index:2;top:16px;bottom:16px;width:14px;border-radius:8px;background:radial-gradient(circle at 50% 8px,#fff0a1 0 3px,#ffcf50 3.5px 6px,transparent 6.5px) center top/14px 42px repeat-y;pointer-events:none}.machine:before{left:-11px}.machine:after{right:-11px}
 .reels{position:absolute;inset:14px 18px 18px;border:3px solid #f2a72d;border-radius:16px;padding:10px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:#260806}.reel{overflow:hidden;border-radius:9px;border:2px solid #b45f1c;background:linear-gradient(90deg,#ffe4a0,#fff2bf 45%,#dba64d);box-shadow:inset 0 12px 18px #9d5a17,inset 0 -12px 18px #9d5a17}.strip{height:100%;display:grid;grid-template-rows:repeat(3,1fr)}.symbol{display:flex;align-items:center;justify-content:center;font-size:clamp(42px,6.1vw,76px);line-height:1;text-shadow:0 4px 0 rgba(111,44,12,.25);border-bottom:1px solid rgba(164,98,24,.2);background:radial-gradient(circle at 50%,rgba(255,255,255,.5),transparent 58%)}
 .machine.spinning .reel{filter:brightness(.78)}
 .controls{align-self:end;height:136px;display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:center;gap:14px}.panel{height:110px;border:2px solid #a66618;border-radius:16px;background:linear-gradient(#5d100b,#371009);box-shadow:0 7px 0 #240706,inset 0 1px #dca03d;padding:10px 14px}.panel-label{text-align:center;text-transform:uppercase;font-size:10px;letter-spacing:2px;color:#d7a858;margin-bottom:7px}.betrow{display:grid;grid-template-columns:44px 1fr 44px;gap:6px}.smallbtn{border:2px solid #cc8b24;border-radius:9px;background:linear-gradient(#8b2115,#56110d);color:#ffd85a;font-size:24px;font-weight:bold;box-shadow:0 3px 0 #270805}.smallbtn:active{transform:translateY(2px);box-shadow:0 1px 0 #270805}.betvalue{text-align:center;font-size:25px;font-weight:bold;color:white;padding-top:4px}.spin-wrap{display:flex;justify-content:center}.spin{width:118px;height:118px;border-radius:50%;border:7px solid #ffd84d;background:radial-gradient(circle at 50% 45%,#ff9b22 0 20%,#ed4c16 21% 58%,#9d1a12 59% 68%,#65100c 69%);box-shadow:0 9px 0 #2d0806,0 12px 20px #1d0403,inset 0 4px 7px #fff3a1;color:white;font-size:23px;font-weight:900;text-transform:uppercase;text-shadow:0 2px 2px #72120b}.spin:active{transform:translateY(5px);box-shadow:0 4px 0 #2d0806}.spin:disabled{filter:grayscale(.6);cursor:not-allowed}.status{text-align:right}.status .panel{padding-top:12px}.status-text{font-family:Georgia,serif;text-align:center;color:#ffe09a;font-size:16px}.status-sub{text-align:center;color:#b98b48;font-size:10px;margin-top:5px}
@@ -26,12 +26,13 @@ body:before{content:"";position:absolute;inset:0;background:radial-gradient(circ
 .machine{width:100%;height:min(520px,100%);min-height:0;max-height:100%}
 .reels{grid-template-columns:repeat(3,minmax(0,1fr))}
 .symbol{font-size:clamp(42px,6.4vw,82px)}
+ .fortune-card{width:clamp(38px,5.2vw,66px);height:clamp(54px,7.4vw,86px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:3px double #8c4a10;border-radius:8px;background:linear-gradient(135deg,#fff0a2,#ffc52e 48%,#df8610);box-shadow:0 3px 5px #5c2e10;color:#9b2413;transform:rotate(-5deg);font-family:Georgia,serif;font-weight:bold}.fortune-card b{font-size:clamp(24px,3.4vw,40px);line-height:1}.fortune-card small{font:700 8px Arial,sans-serif;letter-spacing:1px;color:#7d310d}
 .paylines{position:absolute;inset:23px 26px 26px;width:calc(100% - 52px);height:calc(100% - 49px);z-index:3;pointer-events:none;overflow:visible}.paylines path{fill:none;stroke:#ffe681;stroke-width:.7;stroke-dasharray:2 2;opacity:.34;filter:drop-shadow(0 0 2px #ffc928)}
 .controls{grid-template-columns:minmax(150px,1fr) 1.1fr minmax(150px,1fr)}
 @media(max-width:700px){
  .game{grid-template-rows:60px minmax(0,1fr) 118px;padding:8px 8px 10px}
- .stage{grid-template-columns:92px minmax(0,1fr);gap:4px;width:100%}
- .mascot img{width:125px;max-width:none;max-height:min(42vh,310px)}
+ .stage{grid-template-columns:minmax(72px,84px) minmax(0,1fr);gap:6px;width:100%;overflow:hidden}
+ .mascot{width:100%;overflow:hidden}.mascot img{width:100%;max-width:100%;max-height:min(38vh,260px)}
  .mascot-caption{font-size:10px;letter-spacing:1px;margin-top:-2px}
  .mascot-caption span{font-size:8px}
  .machine{width:100%;height:min(440px,100%);border-width:5px;border-radius:20px}
@@ -49,19 +50,41 @@ body:before{content:"";position:absolute;inset:0;background:radial-gradient(circ
 <section class="controls"><div class="panel"><div class="panel-label">Bet · coins</div><div class="betrow"><button class="smallbtn" id="minus" aria-label="Decrease bet">−</button><div class="betvalue" id="bet">0.40</div><button class="smallbtn" id="plus" aria-label="Increase bet">+</button></div></div><div class="spin-wrap"><button class="spin" id="spin">SPIN</button></div><div class="panel status"><div class="panel-label">Result</div><div class="status-text" id="result">Good luck!</div><div class="status-sub" id="statusSub">3 REELS · 5 PAYLINES</div></div></section>
 </main>
 <script>
-const symbols=['🐯','🍊','🏮','🧧','💰','🍀'];
+const symbols=['🐯','🍊','🏮','🧧','💰','🍀','CARD'];
 const paylines=[[0,0,0],[1,1,1],[2,2,2],[0,1,2],[2,1,0]];
-const payout={ '💰':8,'🧧':6,'🏮':5,'🍀':4,'🍊':3,'🐯':12 };
+const payout={ '💰':8,'🧧':6,'🏮':5,'🍀':4,'🍊':3,'CARD':7,'🐯':12 };
 let coins=1000,bet=.4,spinning=false;
 const reelsEl=document.getElementById('reels'),coinsEl=document.getElementById('coins'),betEl=document.getElementById('bet'),spinBtn=document.getElementById('spin'),machine=document.getElementById('machine'),toast=document.getElementById('toast'),result=document.getElementById('result'),statusSub=document.getElementById('statusSub');
-function randomSymbol(){return symbols[Math.floor(Math.random()*symbols.length)]}
+function randomSymbol(){
+ const roll=Math.random();
+ if(roll<.055)return 'CARD';
+ return symbols[Math.floor(Math.random()*symbols.length)];
+}
+function symbolMarkup(symbol){
+ return symbol==='CARD'
+  ? '<div class="fortune-card" aria-label="Golden fortune card"><b>福</b><small>FORTUNE</small></div>'
+  : symbol;
+}
 function makeGrid(){return Array.from({length:3},()=>Array.from({length:3},randomSymbol))}
-function renderGrid(grid){reelsEl.innerHTML=Array.from({length:3},(_,col)=>`<div class="reel">${grid.map(row=>`<div class="symbol">${row[col]}</div>`).join('')}</div>`).join('')}
+function renderGrid(grid){reelsEl.innerHTML=Array.from({length:3},(_,col)=>`<div class="reel">${grid.map(row=>`<div class="symbol">${symbolMarkup(row[col])}</div>`).join('')}</div>`).join('')}
 function init(){renderGrid(makeGrid());update()}
 function update(){coinsEl.textContent=coins.toFixed(2);betEl.textContent=bet.toFixed(2)}
-function score(grid){let total=0,wins=0,allTigers=grid.flat().filter(s=>s==='🐯').length;for(const line of paylines){const row=line.map((r,col)=>grid[r][col]);const target=row.find(s=>s!=='🐯')||'🐯';const count=row.filter(s=>s===target||s==='🐯').length;if(count===3){total+=bet*payout[target];wins++}}if(allTigers>=3)total+=bet*allTigers;return{total:Math.round(total*100)/100,wins,allTigers}}
-function spin(){if(spinning)return;if(coins<bet){result.textContent='Not enough coins';statusSub.textContent='Lower your bet';return}spinning=true;coins=Math.round((coins-bet)*100)/100;update();spinBtn.disabled=true;machine.classList.add('spinning');result.textContent='Spinning…';statusSub.textContent='Good fortune is turning';const reels=[...document.querySelectorAll('.reel')];reels.forEach((reel,i)=>setTimeout(()=>{reel.innerHTML=`<div class="symbol">${randomSymbol()}</div><div class="symbol">${randomSymbol()}</div><div class="symbol">${randomSymbol()}</div>`;reel.animate([{transform:'translateY(-10%)'},{transform:'translateY(8%)'},{transform:'translateY(0)'}],{duration:260,easing:'ease-out'})},i*120));setTimeout(finish,900)}
-function finish(){const grid=makeGrid();renderGrid(grid);const {total,wins,allTigers}=score(grid);coins=Math.round((coins+total)*100)/100;machine.classList.remove('spinning');spinBtn.disabled=false;spinning=false;update();if(total>0){result.textContent=`+${total.toFixed(2)} coins`;statusSub.textContent=allTigers>=3?`${wins} line win${wins===1?'':'s'} · tiger bonus!`:`${wins} winning payline${wins===1?'':'s'}`;toast.textContent=allTigers>=3?'TIGER BONUS!':total>=bet*8?'FORTUNE!':'NICE WIN!';toast.classList.remove('show');void toast.offsetWidth;toast.classList.add('show')}else{result.textContent='No line win';statusSub.textContent='Try another spin'}}
+function score(grid){
+ let total=0,wins=0,cardWins=0,allTigers=grid.flat().filter(s=>s==='🐯').length;
+ for(const line of paylines){
+  const row=line.map((r,col)=>grid[r][col]);
+  const target=row.find(s=>s!=='🐯')||'🐯';
+  const count=row.filter(s=>s===target||s==='🐯').length;
+  if(count===3){
+   total+=bet*payout[target];wins++;
+   if(target==='CARD')cardWins++;
+  }
+ }
+ if(allTigers>=3)total+=bet*allTigers;
+ return{total:Math.round(total*100)/100,wins,allTigers,cardWins}
+}
+function spin(){if(spinning)return;if(coins<bet){result.textContent='Not enough coins';statusSub.textContent='Lower your bet';return}spinning=true;coins=Math.round((coins-bet)*100)/100;update();spinBtn.disabled=true;machine.classList.add('spinning');result.textContent='Spinning…';statusSub.textContent='Good fortune is turning';const reels=[...document.querySelectorAll('.reel')];reels.forEach((reel,i)=>setTimeout(()=>{reel.innerHTML=`<div class="symbol">${symbolMarkup(randomSymbol())}</div><div class="symbol">${symbolMarkup(randomSymbol())}</div><div class="symbol">${symbolMarkup(randomSymbol())}</div>`;reel.animate([{transform:'translateY(-10%)'},{transform:'translateY(8%)'},{transform:'translateY(0)'}],{duration:260,easing:'ease-out'})},i*120));setTimeout(finish,900)}
+function finish(){const grid=makeGrid();renderGrid(grid);const {total,wins,allTigers,cardWins}=score(grid);coins=Math.round((coins+total)*100)/100;machine.classList.remove('spinning');spinBtn.disabled=false;spinning=false;update();if(total>0){result.textContent=`+${total.toFixed(2)} coins`;statusSub.textContent=allTigers>=3?`${wins} line win${wins===1?'':'s'} · tiger bonus!`:cardWins>0?`${cardWins} fortune card win${cardWins===1?'':'s'}`:`${wins} winning payline${wins===1?'':'s'}`;toast.textContent=allTigers>=3?'TIGER BONUS!':cardWins>0?'FORTUNE CARD!':total>=bet*8?'FORTUNE!':'NICE WIN!';toast.classList.remove('show');void toast.offsetWidth;toast.classList.add('show')}else{result.textContent='No line win';statusSub.textContent='Try another spin'}}
 document.getElementById('plus').onclick=()=>{if(!spinning){bet=Math.min(10,Math.round((bet+.4)*100)/100);update()}};document.getElementById('minus').onclick=()=>{if(!spinning){bet=Math.max(.4,Math.round((bet-.4)*100)/100);update()}};spinBtn.onclick=spin;window.addEventListener('keydown',e=>{if((e.code==='Space'||e.code==='Enter')&&e.target.tagName!=='BUTTON'){e.preventDefault();spin()}});init();
 </script>
 </body>
